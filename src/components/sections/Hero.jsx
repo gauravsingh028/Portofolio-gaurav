@@ -114,16 +114,22 @@ export default function Hero() {
 
               {/* Image container */}
               <div className="relative w-72 h-72 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-accent-500/30 shadow-2xl shadow-accent-500/20">
-                <img
-                  src={personal.profileImage}
-                  alt={personal.name}
-                  className="w-full h-full object-cover"
-                  onError={e => {
-                    e.target.style.display = 'none'
-                    e.target.parentNode.style.background = 'linear-gradient(135deg, rgb(37,37,58), rgb(19,19,31))'
-                    e.target.parentNode.innerHTML = `<div class="w-full h-full flex items-center justify-center text-8xl font-display font-bold text-accent-500">GS</div>`
-                  }}
-                />
+                {personal.profileImage ? (
+                  <img
+                    src={personal.profileImage}
+                    alt={personal.name}
+                    className="w-full h-full object-cover"
+                    onError={e => {
+                      e.target.style.display = 'none'
+                      e.target.parentNode.style.background = 'linear-gradient(135deg, rgb(37,37,58), rgb(19,19,31))'
+                      e.target.parentNode.innerHTML = `<div class="w-full h-full flex items-center justify-center text-8xl font-display font-bold text-accent-500">GS</div>`
+                    }}
+                  />
+                ) : (
+                  <div className="w-full h-full flex items-center justify-center text-8xl font-display font-bold text-accent-500 bg-gradient-to-br from-[rgb(37,37,58)] to-[rgb(19,19,31)]">
+                    GS
+                  </div>
+                )}
               </div>
 
               {/* Floating badge */}
