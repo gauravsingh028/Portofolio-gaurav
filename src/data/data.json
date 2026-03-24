@@ -1,0 +1,226 @@
+{
+  "personal": {
+    "name": "Gaurav Singh",
+    "tagline": "B.Tech CSE Student | Full Stack Developer",
+    "bio": "Passionate Computer Science student at Lovely Professional University, crafting scalable web applications and solving complex algorithmic problems. I bridge the gap between elegant frontend experiences and robust backend systems.",
+    "email": "gaurav4116gsa@gmail.com",
+    "phone": "+91-9140646876",
+    "location": "Phagwara, Punjab, India",
+    "linkedin": "https://www.linkedin.com/in/gauravsingh028",
+    "github": "https://github.com/gauravsingh02",
+    "resume": "/resume.pdf",
+    "available": true,
+    "profileImage": "/profile.jpg"
+  },
+
+  "education": [
+    {
+      "id": 1,
+      "institution": "Lovely Professional University",
+      "location": "Phagwara, Punjab",
+      "degree": "Bachelor of Technology",
+      "field": "Computer Science & Engineering",
+      "grade": "CGPA: 7.2",
+      "duration": "Aug 2023 – Present",
+      "icon": "🎓",
+      "coursework": ["Data Structures & Algorithms", "Operating Systems", "Database Management", "Computer Networks", "Web Development", "Object Oriented Programming"]
+    },
+    {
+      "id": 2,
+      "institution": "R B T Vidyalaya",
+      "location": "Deoria, Uttar Pradesh",
+      "degree": "Intermediate (Class XII)",
+      "field": "Science",
+      "grade": "87%",
+      "duration": "Apr 2021 – Mar 2022",
+      "icon": "📚",
+      "coursework": []
+    },
+    {
+      "id": 3,
+      "institution": "R B T Vidyalaya",
+      "location": "Deoria, Uttar Pradesh",
+      "degree": "Matriculation (Class X)",
+      "field": "General",
+      "grade": "85%",
+      "duration": "Apr 2019 – Mar 2020",
+      "icon": "📖",
+      "coursework": []
+    }
+  ],
+
+  "skills": {
+    "languages": [
+      { "name": "Java", "level": 80, "icon": "☕" },
+      { "name": "C++", "level": 75, "icon": "⚙️" },
+      { "name": "JavaScript", "level": 85, "icon": "⚡" },
+      { "name": "SQL", "level": 72, "icon": "🗄️" },
+      { "name": "PHP", "level": 65, "icon": "🐘" }
+    ],
+    "frontend": [
+      { "name": "React.js", "level": 82, "icon": "⚛️" },
+      { "name": "HTML5", "level": 90, "icon": "🌐" },
+      { "name": "CSS3", "level": 85, "icon": "🎨" },
+      { "name": "Tailwind CSS", "level": 80, "icon": "💨" },
+      { "name": "Bootstrap", "level": 78, "icon": "🅱️" }
+    ],
+    "backend": [
+      { "name": "Node.js", "level": 75, "icon": "🟢" },
+      { "name": "Express.js", "level": 72, "icon": "🚀" },
+      { "name": "REST APIs", "level": 78, "icon": "🔗" }
+    ],
+    "database": [
+      { "name": "MySQL", "level": 78, "icon": "🐬" },
+      { "name": "MongoDB", "level": 80, "icon": "🍃" }
+    ],
+    "tools": [
+      { "name": "Git", "level": 82, "icon": "🌿" },
+      { "name": "GitHub", "level": 85, "icon": "🐙" },
+      { "name": "Linux", "level": 70, "icon": "🐧" },
+      { "name": "VS Code", "level": 90, "icon": "💻" }
+    ]
+  },
+
+  "projects": [
+    {
+      "id": 1,
+      "title": "Resume Builder & Job Finder",
+      "description": "A dynamic web platform enabling users to create, customize, and download professional resumes through a responsive, mobile-friendly interface with integrated real-time job search functionality.",
+      "longDescription": "Engineered a full-featured platform with secure authentication, database-driven resume storage, and real-time job listings fetched via external APIs based on skills, keywords, and location.",
+      "tech": ["HTML", "CSS", "JavaScript", "PHP", "MySQL", "REST APIs"],
+      "github": "https://github.com/gauravsingh02",
+      "demo": "#",
+      "image": "/projects/resume-builder.jpg",
+      "featured": true,
+      "date": "Apr 2025",
+      "category": "Web App"
+    },
+    {
+      "id": 2,
+      "title": "File Compression (Huffman)",
+      "description": "A Huffman-based file compression system achieving 40–60% text file size reduction using optimal prefix-free encoding with O(n log n) time complexity.",
+      "longDescription": "Developed a modular C++ solution applying trees, heaps, maps, file handling, and bit-level manipulation. Optimized tree construction using a min-heap approach for scalable performance.",
+      "tech": ["C++", "Priority Queue", "Min-Heap", "Trees", "Bit Manipulation"],
+      "github": "https://github.com/gauravsingh02",
+      "demo": null,
+      "image": "/projects/huffman.jpg",
+      "featured": true,
+      "date": "Jul 2025",
+      "category": "DSA"
+    },
+    {
+      "id": 3,
+      "title": "Landing Page UI Design",
+      "description": "A responsive landing page with clean layout, intuitive navigation, mobile-first principles, and interactive UI components with smooth animations.",
+      "longDescription": "Structured a modular front-end architecture ensuring cross-browser compatibility, performance efficiency, and reusable styling components with dynamic content rendering.",
+      "tech": ["HTML", "CSS", "JavaScript", "Bootstrap", "Git"],
+      "github": "https://github.com/gauravsingh02",
+      "demo": "#",
+      "image": "/projects/landing.jpg",
+      "featured": false,
+      "date": "Oct 2024",
+      "category": "Frontend"
+    }
+  ],
+
+  "certificates": [
+    {
+      "id": 1,
+      "name": "Master Generative AI",
+      "issuer": "Udemy",
+      "date": "Aug 2025",
+      "icon": "🤖",
+      "color": "from-orange-500 to-red-500"
+    },
+    {
+      "id": 2,
+      "name": "Social Networks",
+      "issuer": "NPTEL",
+      "date": "Apr 2025",
+      "icon": "🌐",
+      "color": "from-blue-500 to-cyan-500"
+    },
+    {
+      "id": 3,
+      "name": "Java Neo Colab",
+      "issuer": "IamNeo",
+      "date": "May 2025",
+      "icon": "☕",
+      "color": "from-yellow-500 to-orange-500"
+    },
+    {
+      "id": 4,
+      "name": "C Programming",
+      "issuer": "Skill India / LearnVern",
+      "date": "Feb 2024",
+      "icon": "⚙️",
+      "color": "from-green-500 to-teal-500"
+    }
+  ],
+
+  "achievements": [
+    {
+      "id": 1,
+      "title": "MongoDB Level 13",
+      "description": "Achieved Level 13 proficiency in MongoDB through hands-on practice and database problem solving.",
+      "date": "Jun 2025",
+      "icon": "🍃",
+      "tag": "Database"
+    },
+    {
+      "id": 2,
+      "title": "Binary Blitz Web Hackathon",
+      "description": "Actively participated demonstrating strong problem-solving and web development skills.",
+      "date": "Jan 2025",
+      "icon": "⚡",
+      "tag": "Hackathon"
+    },
+    {
+      "id": 3,
+      "title": "CodeQuest Training",
+      "description": "Completed structured DSA training covering arrays, recursion, trees, graphs, and dynamic programming.",
+      "date": "Jul 2025",
+      "icon": "🏆",
+      "tag": "DSA"
+    }
+  ],
+
+  "competitiveProgramming": [
+    {
+      "platform": "LeetCode",
+      "username": "gauravsingh02",
+      "problems": 100,
+      "icon": "🟡",
+      "url": "#",
+      "color": "from-yellow-400 to-orange-500"
+    },
+    {
+      "platform": "HackerRank",
+      "username": "gaurav4116gsa",
+      "problems": 80,
+      "icon": "🟢",
+      "url": "#",
+      "color": "from-green-400 to-teal-500"
+    },
+    {
+      "platform": "CodeChef",
+      "username": "gaurav_02",
+      "problems": 50,
+      "icon": "🔵",
+      "url": "#",
+      "color": "from-blue-400 to-indigo-500"
+    }
+  ],
+
+  "training": [
+    {
+      "id": 1,
+      "program": "CodeQuest",
+      "type": "Training Program",
+      "duration": "Jul 2025",
+      "description": "Strengthened core DSA foundations through hands-on problem-solving, weekly challenges, and structured learning. Topics: arrays, strings, recursion, linked lists, trees, graphs, dynamic programming.",
+      "tech": ["HTML", "CSS", "JavaScript", "Bootstrap", "Git/GitHub"],
+      "certificate": "#"
+    }
+  ]
+}
